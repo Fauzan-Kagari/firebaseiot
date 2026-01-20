@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "137472041928",
+    "firebase_url": "https://remed-4869-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "remed-4869",
+    "storage_bucket": "remed-4869.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:137472041928:android:3710528be45648dbdad6fd",
+        "android_client_info": {
+          "package_name": "com.example.uts"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBsMq6UFvx08dT-Ia37c6UW3Ist3O8IUB8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
